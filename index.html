@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Completed Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="projects" aria-label="Завершённые проекты">
+    <div class="projects__inner">
+      <div class="projects__left">
+        <h2 class="projects__title">
+          <span class="projects__title-stack">
+            <span class="projects__title-line" data-title-line1></span>
+            <span class="projects__title-line" data-title-line2></span>
+          </span>
+        </h2>
+        <div class="projects__left-mid">
+          <p class="projects__desc" data-slide-desc></p>
+          <dl class="projects__specs">
+            <div class="projects__spec">
+              <dt>City:</dt>
+              <dd class="projects__city" data-field="city">
+                <span class="projects__city-line" data-city-line1></span>
+                <span class="projects__city-line" data-city-line2></span>
+              </dd>
+            </div>
+            <div class="projects__spec">
+              <dt>Apartment area:</dt>
+              <dd data-field="area"></dd>
+            </div>
+            <div class="projects__spec">
+              <dt>Repair time:</dt>
+              <dd data-field="time"></dd>
+            </div>
+            <div class="projects__spec">
+              <dt>Repair cost:</dt>
+              <dd data-field="cost"></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="projects__controls" role="group" aria-label="Навигация по слайдам">
+          <button type="button" class="projects__arrow" data-dir="prev" aria-label="Предыдущий слайд">←</button>
+          <div class="projects__dots" role="tablist" aria-label="Слайды"></div>
+          <button type="button" class="projects__arrow" data-dir="next" aria-label="Следующий слайд">→</button>
+        </div>
+      </div>
+      <div class="projects__right">
+        <nav class="projects__tabs" aria-label="Проекты">
+          <!-- кнопки добавляет JS -->
+        </nav>
+        <div class="projects__image-wrap">
+          <img class="projects__image" src="" alt="" data-slide-img />
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="main.js"></script>
+</body>
+</html>
